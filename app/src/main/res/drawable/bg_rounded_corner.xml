@@ -1,0 +1,11 @@
+<!-- File: app/src/main/res/drawable/bg_rounded_corner.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- 1. Đổi màu nền sang màu bạn yêu cầu -->
+    <solid android:color="#1c1c1e" />
+
+    <!-- 2. Thêm góc bo tròn (bạn có thể thay đổi giá trị 16dp) -->
+    <corners android:radius="16dp" />
+
+</shape>

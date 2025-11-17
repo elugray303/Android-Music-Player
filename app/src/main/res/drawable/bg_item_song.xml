@@ -1,0 +1,11 @@
+<!-- File: app/src/main/res/drawable/bg_mini_player_rounded.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Màu nền của MiniPlayer -->
+    <solid android:color="#393a44" />
+
+    <!-- Độ bo tròn của các góc (bạn có thể tăng/giảm giá trị này) -->
+    <corners android:radius="12dp" />
+
+</shape>

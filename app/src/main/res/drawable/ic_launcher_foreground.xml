@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100.0"
+    android:viewportHeight="100.0">
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 0,0 L 100,0 L 100,100 L 0,100 Z"/>
+
+
+    <group android:name="red_petals" android:pivotX="50.0" android:pivotY="50.0">
+        <group android:rotation="0.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="15.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="30.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="45.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="60.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="75.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="90.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="105.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="120.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="135.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="150.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="165.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="180.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="195.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="210.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="225.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="240.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="255.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="270.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="285.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="300.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="315.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="330.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+        <group android:rotation="345.0">
+            <path android:fillColor="#FF0000" android:pathData="M 50.0,50.0 L 52.34,32.14 L 50.0,2.0 L 47.66,32.14 Z"/>
+        </group>
+    </group>
+
+    <group android:name="yellow_rays" android:pivotX="50.0" android:pivotY="50.0">
+        <group android:rotation="0.0">
+            <path android:fillColor="#FFD700" android:pathData="M 50.0,50.0 L 51.30,40.87 L 50.0,10.0 L 48.70,40.87 Z"/>
+        </group>
+        <group android:rotation="15.0">
+            <path android:fillColor="#FFD700" android:pathData="M 50.0,50.0 L 51.30,40.87 L 50.0,10.0 L 48.70,40.87 Z"/>
+        </group>
+        <group android:rotation="30.0">
+            <path android:fillColor="#FFD700" android:pathData="M 50.0,50.0 L 51.30,40.87 L 50.0,10.0 L 48.70,40.87 Z"/>
+        </group>
+    </group>
+
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M 50,42 A 8,8 0 1,1 50,58 A 8,8 0 1,1 50,42 Z"/>
+
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M 50,47 A 3,3 0 1,1 50,53 A 3,3 0 1,1 50,47 Z"/>
+
+</vector>

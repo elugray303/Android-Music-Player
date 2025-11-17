@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#282433"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:padding="16dp">
+
+    <!--    <ImageView-->
+    <!--        android:id="@+id/bgImage"-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="match_parent"-->
+    <!--        android:scaleType="centerCrop"-->
+    <!--        android:src="@drawable/list"-->
+    <!--        android:contentDescription="Background"-->
+    <!--        android:alpha="0.8" />-->
+
+    <LinearLayout
+        android:id="@+id/contentArea"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/bottomBar"
+        android:padding="0dp">
+
+        <TextView
+            android:id="@+id/tvLyrics"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:text="Danh sách nhạc"
+            android:textColor="#FFFFFFFF"
+            android:textStyle="bold"
+            android:textSize="24sp" />
+
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:iconifiedByDefault="false"
+            app:queryHint="Tìm kiếm bài hát..."
+            android:background="@drawable/bg_rounded_corner"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewSongs"
+            android:layout_above="@+id/miniPlayerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:background="@drawable/bg_rounded_viewsong"
+            android:clipToOutline="true"
+            android:layout_marginBottom="8dp"
+            android:layout_weight="1" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:background="@drawable/bg_rounded_corner"
+        android:paddingHorizontal="0dp">
+
+        <LinearLayout
+            android:id="@+id/tabAll"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_rounded_corner"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/btnAll"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Tất cả"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tabFav"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_rounded_corner"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/btnFav"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  Yêu thích"
+                android:textStyle="bold"
+                android:textColor="#B0B0B0" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- NÚT TÀI KHOẢN GÓC PHẢI TRÊN -->
+    <ImageButton
+        android:id="@+id/btnAuth"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_margin="0dp"
+        android:padding="10dp"
+        android:background="@drawable/bg_mini_player_rounded"
+        android:tint="#FFFFFFFF"
+        app:srcCompat="@drawable/ic_person_outline"
+        android:contentDescription="Đăng nhập / Tài khoản" />
+
+    <include
+        android:id="@+id/miniPlayerLayout"
+        layout="@layout/layout_mini_player"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_above="@id/bottomBar"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp"
+        />
+
+</RelativeLayout>
